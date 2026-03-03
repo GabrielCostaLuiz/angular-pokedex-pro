@@ -1,59 +1,54 @@
-# Pokedex
+# ⚡ Angular Pokedex Pro
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+Uma Pokédex moderna, performática e elegante construída com as tecnologias mais recentes do ecossistema Angular. Este projeto foi desenvolvido para demonstrar o poder dos **Signals**, a flexibilidade do **GraphQL** e padrões avançados de **Clean Code**.
 
-## Development server
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-To start a local development server, run:
+## ✨ Funcionalidades Principais
 
-```bash
-ng serve
-```
+- 🚀 **Signals Architecture**: Gerenciamento de estado reativo e ultra-performático nativo do Angular.
+- 🔍 **Busca Reativa com Debounce**: Sistema de busca inteligente que aguarda o usuário terminar de digitar e evita chamadas redundantes à API.
+- 🌐 **Sincronização com URL**: A busca é refletida em tempo real nos Query Params, permitindo links compartilháveis.
+- 📊 **GraphQL & Apollo**: Integração robusta via Apollo Angular para consumo eficiente de dados.
+- 📄 **Paginação Pro**: Sistema completo de paginação com sensores inteligentes para desabilitar controles.
+- 🎨 **Design Pokédex Real**: UI inspirada no dispositivo clássico com cortes diagonais via CSS `clip-path` e animações fluidas.
+- 🏗️ **Arquitetura Sênior**: Uso de Path Aliases (@app/*, @shared/*), Injeção de Dependências e tipagem estrita (Strict Mode).
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🛠️ Tecnologias Utilizadas
 
-## Code scaffolding
+- **Angular v19+**
+- **Apollo Angular (GraphQL)**
+- **Tailwind CSS**
+- **Lucide Icons**
+- **RxJS Interop (toSignal/toObservable)**
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🚀 Como Executar o Projeto
 
-```bash
-ng generate component component-name
-```
+1.  **Clonar o repositório:**
+    ```bash
+    git clone https://github.com/GabrielCostaLuiz/angular-pokedex-pro.git
+    ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+2.  **Instalar dependências:**
+    ```bash
+    npm install
+    ```
 
-```bash
-ng generate --help
-```
+3.  **Iniciar o servidor de desenvolvimento:**
+    ```bash
+    npm run start
+    ```
 
-## Building
+4.  **Acessar no navegador:**
+    Abra [http://localhost:4200](http://localhost:4200)
 
-To build the project run:
+## 📚 Guia de Estudos
 
-```bash
-ng build
-```
+Este projeto inclui um arquivo exclusivo `ANGULAR_STUDY_GUIDE.md` que documenta mais de 30 decisões arquiteturais e conceitos aprendidos durante o desenvolvimento, desde o uso de `super()` até a eficiência de Render Hooks.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Desenvolvido por [Gabriel Costa Luiz](https://github.com/GabrielCostaLuiz) 🚀
