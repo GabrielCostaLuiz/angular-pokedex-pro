@@ -1,0 +1,15 @@
+<div class="relative rounded-xl shadow-md  cursor-pointer hover:shadow-lg transition-all duration-300 flex items-center max-w-md mx-auto  overflow-hidden group" 
+[ngClass]="{ 'hover:bg-[#313131]': true, 'hover:text-white': true }"
+>
+
+    <div class="absolute inset-0 bg-transparent  [clip-path:polygon(0_0,48%_0,42%_100%,0_100%)]  transition-colors duration-300 " [ngClass]="{ 'group-hover:bg-[#EE5334]': true }"></div>
+
+    <div class="flex gap-5 items-center flex-1  rounded-l-xl py-2 pl-2 h-10 relative z-10">
+    <img [src]="sprites()[0].sprites.other.home.front_default" alt="{{ name() }}" class="object-cover h-full">
+    <span class="">No. #{{ pokeId().toString().padStart(3, '0') }}</span>
+    </div>
+    
+    <div class="flex-1  h-10 flex items-center rounded-r-xl relative z-10">
+        <h3 class="text-lg font-semibold  capitalize">{{ name() }}</h3>
+    </div>
+</div>

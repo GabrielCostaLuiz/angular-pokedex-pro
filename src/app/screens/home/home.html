@@ -1,0 +1,47 @@
+<div class="mx-auto container max-w-3xl px-10 space-y-10">
+    <div class="mx-auto max-w-sm flex gap-5 ">
+         <div class="relative w-full">
+        <input #searchInputRef [value]="searchInput()" (input)="searchInput.set($event.target.value)" type="text" placeholder="Procurar Pokemon" class="w-full py-2 pl-3 pr-8 rounded-full bg-white  shadow">
+        <app-icon name="search" size="16px" class="absolute! top-1.5 right-1.5 text-2xl z-20 cursor-pointer" (click)="searchInputRef.focus()"/>
+
+        
+    </div>
+         <div class="flex gap-5 ">
+        <select #limitSelect name="limit" id="" [value]="limit()" (change)="changeLimit(+limitSelect.value)" class="px-2 rounded-lg bg-white text-black  shadow"  >
+            <option value="10">10</option>
+            <option value="20">20</option>
+            <option value="30">30</option>
+        </select>
+    </div>
+    </div>
+   
+
+   
+
+    @if (isLoading()) {
+        <div class="text-center ">
+            <p class="text-gray-500 animate-pulse">Buscando pokémons na sua pokedex...</p>
+        </div>
+    } @else if (error()) {
+        <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded text-center ">
+            <p>{{ error() }}</p>
+            <button (click)="ngOnInit()" class="mt-2 text-sm underline font-bold">Tentar novamente</button>
+        </div>
+    } @else {
+        <div class="">
+            <div class="flex gap-5  justify-around mb-5">
+                
+                <button (click)="loadLess()" [disabled]="offset() === 0" [class]="offset() === 0 ? 'opacity-50 cursor-not-allowed!' : 'cursor-pointer'"><app-icon name="chevronLeft" size="20px" class=" bg-amber-500 rounded-full  flex items-center justify-center"   /></button>
+                <button (click)="loadMore()" [class]="total() <= limit() + offset() ? 'opacity-50 cursor-not-allowed!' : 'cursor-pointer'" [disabled]="total() <= limit() + offset()"><app-icon name="chevronRight" size="20px" class=" bg-amber-500 rounded-full  flex items-center justify-center" /></button>
+            </div>
+
+       
+        <div class="flex flex-col gap-5">
+            @for (pokemon of pokemons(); track pokemon.id) {
+                <app-pokemon-card [name]="pokemon.name" [pokeId]="pokemon.id" [sprites]="pokemon.pokemonsprites"/>
+            }
+        </div>
+         </div>
+    }
+</div>
+
